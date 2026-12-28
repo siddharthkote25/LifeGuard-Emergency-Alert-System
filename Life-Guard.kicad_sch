@@ -2,8 +2,20 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 137276e1-f935-4018-aee0-1b5c71f9431c)
+	(uuid "137276e1-f935-4018-aee0-1b5c71f9431c")
 	(paper "A4")
+	(title_block
+		(title "LifeGuard – Emergency Alert System")
+		(date "2026-12-20")
+		(company "Personal project ")
+		(comment 1 "Smart Wearable Emergency Alert and Tracking System")
+		(comment 2 "Designed using KiCad")
+		(comment 3 "GPS-Based Location Tracking")
+		(comment 4 "GSM-Based Emergency Notification")
+		(comment 5 "Fall Detection and Monitoring")
+		(comment 6 "SOS Manual Alert Function")
+		(comment 7 "Personal Safety and Protection")
+	)
 	(lib_symbols)
 	(sheet_instances
 		(path "/"
