@@ -2937,8 +2937,8 @@
 		(uuid "2cac3beb-48f7-42f1-9e7a-c6e513d772c7")
 	)
 	(rectangle
-		(start 62.23 168.91)
-		(end 157.48 185.42)
+		(start 68.58 168.91)
+		(end 161.29 184.15)
 		(stroke
 			(width 0)
 			(type default)
@@ -2946,7 +2946,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "5542e79a-fc30-476e-afdc-d8af5c937793")
+		(uuid "7461c63c-5281-4ac8-970f-8946a0cfe6eb")
 	)
 	(junction
 		(at 86.36 50.8)
@@ -4104,16 +4104,6 @@
 		)
 		(uuid "d23593f9-4e8e-4543-b205-31022a5481be")
 	)
-	(label "LifeGuard"
-		(at 241.3 160.02 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-			(justify left bottom)
-		)
-		(uuid "f662b562-3c71-4ea7-a274-e9554f3c7007")
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 99.06 106.68 180)
@@ -4316,6 +4306,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 77.47 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1adda23f-703c-4ba1-a8a4-d5fd0a43a5d9")
+		(property "Reference" "H1"
+			(at 80.01 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 80.01 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 77.47 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 77.47 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Wearable Emergency (Safety device)"
+				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 86.36 50.8 0)
 		(unit 1)
@@ -4388,6 +4454,82 @@
 			(project "Wearable Emergency (Safety device)"
 				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 116.84 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d7c1d18-3dbe-4174-a0ae-568c4b0aa9da")
+		(property "Reference" "H3"
+			(at 119.38 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 119.38 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 116.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 116.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Wearable Emergency (Safety device)"
+				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -4495,7 +4637,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 113.53 175.472 0)
+		(at 97.4189 175.2234 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4504,85 +4646,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2e8029bc-453b-4aed-ae8d-46d601f8fd88")
-		(property "Reference" "H3"
-			(at 116.07 174.2019 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 116.07 176.7419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 113.53 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.53 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 113.53 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Wearable Emergency (Safety device)"
-				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 93.9533 175.472 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2eae673e-e25d-44e8-8fdc-bbdef9e8f5e8")
+		(uuid "6fe86323-67e2-40b9-9432-c12fb2eaa384")
 		(property "Reference" "H2"
-			(at 96.4933 174.2019 0)
+			(at 99.9589 173.9533 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4593,7 +4659,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 96.4933 176.7419 0)
+			(at 99.9589 176.4933 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4604,7 +4670,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 93.9533 175.472 0)
+			(at 97.4189 175.2234 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4615,7 +4681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.9533 175.472 0)
+			(at 97.4189 175.2234 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4626,7 +4692,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 93.9533 175.472 0)
+			(at 97.4189 175.2234 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4770,7 +4836,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 82.55 59.436 90)
 			(hide yes)
 			(show_name no)
@@ -4846,82 +4912,6 @@
 			(project "Wearable Emergency (Safety device)"
 				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
 					(reference "BT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 73.66 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3beeba4-05c4-4380-acc1-b7c6a7240727")
-		(property "Reference" "H1"
-			(at 76.2 173.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 76.2 176.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 73.66 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 73.66 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Wearable Emergency (Safety device)"
-				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
-					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -5089,82 +5079,6 @@
 			(project "Wearable Emergency (Safety device)"
 				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 133.1066 175.472 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ba013a82-f16f-4bd3-95dd-6ec8de009a4a")
-		(property "Reference" "H4"
-			(at 135.6466 174.2019 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 135.6466 176.7419 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 133.1066 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.1066 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 133.1066 175.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Wearable Emergency (Safety device)"
-				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
-					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -5364,7 +5278,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
 			(at 93.98 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5407,6 +5321,82 @@
 			(project "Wearable Emergency (Safety device)"
 				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 136.6464 175.6363 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0a23ac4-832d-4fbb-aef0-57dfdc056f68")
+		(property "Reference" "H4"
+			(at 139.1864 174.3662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 139.1864 176.9062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 136.6464 175.6363 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 136.6464 175.6363 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 136.6464 175.6363 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Wearable Emergency (Safety device)"
+				(path "/bb5c602a-1ff6-44d6-bed2-1750c1366bf6"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -5551,7 +5541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32-DEVKIT-V1:MODULE_ESP32_DEVKIT_V1"
+		(property "Footprint" "RF_Module:ESP32-DEVKIT-V1"
 			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5874,7 +5864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper: Buzzer_12x9.5RM7.6"
+		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
 			(at 90.17 133.985 90)
 			(hide yes)
 			(show_name no)
