@@ -5541,7 +5541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-DEVKIT-V1"
+		(property "Footprint" "RF_Module:ESP32-C3-DevKitM-1"
 			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
